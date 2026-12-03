@@ -1,12 +1,6 @@
 #include <string>
 #include <vector>
 
-void shift_left() {
-    unsigned int n = 7u;
-    unsigned int shifted = n << 4;
-    (void)shifted;
-}
-
 void center_digit() {
     int n = 98765;
     int digits = 0;
@@ -41,17 +35,14 @@ void text_contains() {
 }
 
 extern "C" int silver_orbit();
-extern "C" void misty_crescent();
-extern "C" void bright_canyon();
-extern "C" void cobalt_quartz();
+extern "C" void serene_crescent();
+extern "C" void prime_delta();
 
 int main() {
-    shift_left();
     center_digit();
     char_frequency();
     text_contains();
-    misty_crescent();
-    bright_canyon();
-    cobalt_quartz();
+    serene_crescent();
+    prime_delta();
     return silver_orbit();
 }
